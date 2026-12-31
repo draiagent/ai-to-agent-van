@@ -38,3 +38,17 @@
 ## 最小研究驗證
 
 選一件去識別化的實際任務，保留部門寄件、幕僚長收件、手機裁示、原線回執、次日查回及驗收結果。由另一位審查者比對同一編號的日期、數量與決策是否一致。若只能找到日報而查不到後續回覆，該案只能支持「已彙整」。若只有單一部門成功，也無法推論八部門均可運作。
+
+## 附錄｜幕僚長 Agent 的設計依據（設計推論）
+
+VAN 由幕僚長 Agent 先審核彙整，經營者只看重點，原因是人一次能處理的資訊有限。短期記憶廣度約 7±2 項 [1]；需要深度思考時，注意力焦點約 4±1 項 [2]。在不同任務之間切換，要重新設定目標與規則 [3]；工作被打斷後，常要隔二十多分鐘才回到原任務 [4]。益力康有八個部門，如果由經營者逐份閱讀，已經接近上述範圍。因此 VAN 讓幕僚長 Agent 負責逐份閱讀與彙整，做法參考多代理系統由子代理回傳濃縮摘要的方式 [5]，最終決策權仍保留在經營者手上。
+
+以上為設計推論，不主張任何固定上限，實際管理效益仍待驗證。
+
+**參考文獻**
+
+1. Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. *Psychological Review, 63*(2), 81–97.
+2. Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. *Behavioral and Brain Sciences, 24*(1), 87–114.
+3. Rubinstein, J. S., Meyer, D. E., & Evans, J. E. (2001). Executive control of cognitive processes in task switching. *Journal of Experimental Psychology: Human Perception and Performance, 27*(4), 763–797.
+4. Mark, G., González, V. M., & Harris, J. (2005). No task left behind? Examining the nature of fragmented work. *Proceedings of CHI '05*, 321–330. https://doi.org/10.1145/1054972.1055017
+5. Anthropic. (2025). Effective context engineering for AI agents. https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
